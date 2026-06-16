@@ -1,0 +1,83 @@
+= 🌍 Welkom bij AdventuresCraft =
+
+Welkom op de officiële AdventuresCraft Wiki!
+
+AdventuresCraft is een Survival server met een focus op economie, PvP, bouwen en een actieve community. Op deze wiki vind je alle informatie over onze systemen, functies en mogelijkheden.
+
+----
+
+== 📌 Serverinformatie ==
+
+* **IP-adres:** play.adventurescraft.com
+* **Versie:** 1.21.11+
+* **Gamemode:** Survival • Economy • PvP
+
+----
+
+== 🔗 Belangrijke Links ==
+
+=== 💬 Discord ===
+
+Word lid van onze community, ontvang ondersteuning en blijf op de hoogte van updates.
+
+Discord:
+https://discord.gg/JOUWCODE
+
+=== 🛒 Webshop ===
+
+Steun de server en ontvang exclusieve voordelen zoals Ranks, Bundles en Tokens.
+
+Webshop:
+https://store.adventurescraft.com
+
+=== 🗺️ Dynmap ===
+
+Bekijk de wereld live vanuit je browser.
+
+Dynmap:
+https://map.adventurescraft.com
+
+----
+
+== ⭐ Server Functies ==
+
+=== 💰 Economie ===
+Verdien geld door te handelen, verkopen en investeren. Werk jezelf omhoog naar de top van de Baltop.
+
+=== 🏪 PlayerWarps ===
+Bezoek spelerswinkels, XP Farms en indrukwekkende bouwwerken van andere spelers.
+
+=== 🎁 Crates ===
+Verzamel Epic Keys en Legendary Keys voor exclusieve beloningen.
+
+=== 🪙 Tokens ===
+Gebruik tokens voor claimblocks, crates en andere voordelen.
+
+=== 📈 Levels ===
+Verdien ervaring en stijg in level terwijl je speelt.
+
+=== 🛡️ Claims ===
+Bescherm je gebouwen en bezittingen tegen griefing met ClaimBlocks.
+
+----
+
+== 📚 Wiki Pagina's ==
+
+* [[Aan de slag]]
+* [[Commando's]]
+* [[Rangen]]
+* [[PlayerWarps]]
+* [[Tokens]]
+* [[Crates]]
+* [[Stemmen]]
+* [[Economie]]
+* [[Regels]]
+* [[Veelgestelde Vragen]]
+
+----
+
+== ❤️ Bedankt voor je steun ==
+
+Iedere speler draagt bij aan de groei van AdventuresCraft. Door te spelen, te stemmen en deel uit te maken van onze community help je de server verder te ontwikkelen.
+
+Veel plezier op AdventuresCraft!
