@@ -21,21 +21,21 @@ AdventuresCraft is een Survival server met een focus op economie, PvP, bouwen en
 Word lid van onze community, ontvang ondersteuning en blijf op de hoogte van updates.
 
 Discord:
-https://discord.gg/JOUWCODE
+https://discord.gg/7jurYmSvbD
 
 === Webshop ===
 
 Steun de server en ontvang exclusieve voordelen zoals Ranks, Bundles en Tokens.
 
 Webshop:
-https://store.adventurescraft.com
+https://adventurescraft.tebex.io/
 
 === Dynmap ===
 
 Bekijk de wereld live vanuit je browser.
 
 Dynmap:
-https://map.adventurescraft.com
+http://185.228.82.214:25741/
 
 ----
 
