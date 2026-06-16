@@ -1,112 +1,91 @@
 = Aan de slag =
 
-Nieuw op AdventuresCraft? Geen zorgen! Op deze pagina leggen we stap voor stap uit hoe je kunt beginnen.
+Welkom op AdventuresCraft!
+
+Ben je nieuw op de server? Op deze pagina vind je alles wat je nodig hebt om goed van start te gaan. Binnen enkele minuten heb je een eigen plek gevonden, een basis gebouwd en ben je klaar om jouw avontuur te beginnen.
 
 ----
 
-== Eerste keer joinen ==
+== Je avontuur begint ==
 
-Wanneer je voor het eerst de server betreedt, kom je terecht in de lobby. Vanuit hier kun je de Survival wereld betreden en beginnen aan jouw avontuur.
+Na het joinen van de server kun je direct de Survival wereld betreden en op zoek gaan naar een locatie voor je eerste basis.
 
-Server IP:
-
-'''play.adventurescraft.com'''
+Neem rustig de tijd om de wereld te verkennen en een plek te kiezen die bij jou past.
 
 ----
 
-== Een plek vinden ==
+== Bouw een eigen basis ==
 
-Gebruik een Random Teleport om een goede locatie te vinden voor je basis.
+Verzamel grondstoffen, maak gereedschap en begin met het bouwen van jouw eerste huis of basis.
 
-Commando:
-
-'''/rtp'''
-
-Zo word je naar een willekeurige plek in de Survival wereld geteleporteerd.
+Of je nu kiest voor een klein huisje of een gigantisch project, alles begint met een goede locatie en een stevige voorraad materialen.
 
 ----
 
-== Je eerste basis bouwen ==
+== Bescherm je eigendommen ==
 
-Zodra je een geschikte locatie hebt gevonden, kun je beginnen met het verzamelen van grondstoffen en het bouwen van een basis.
+Zodra je een geschikte plek hebt gevonden, is het belangrijk om je terrein te beschermen tegen griefing en ongewenste bezoekers.
 
-We raden aan om direct een claim aan te maken zodat andere spelers jouw bouwwerken niet kunnen aanpassen.
+Op AdventuresCraft maak je gebruik van ClaimBlocks om jouw gebied veilig te houden.
 
-----
-
-== Je land beschermen ==
-
-Op AdventuresCraft gebruik je ClaimBlocks om je terrein te beschermen.
-
-ClaimBlocks ontvang je door te spelen en kunnen daarnaast op verschillende manieren worden verdiend.
-
-Meer informatie vind je op de pagina:
+Meer informatie hierover vind je op de pagina:
 
 [[Claims]]
 
 ----
 
-== Geld verdienen ==
+== Verdien geld ==
 
-Er zijn verschillende manieren om geld te verdienen:
+De economie speelt een belangrijke rol op de server.
 
-* Grondstoffen verkopen
-* Een eigen winkel openen
-* Stemmen op de server
-* Handelen met andere spelers
-* Deelname aan evenementen
+Je kunt geld verdienen door grondstoffen te verzamelen, items te verkopen, handel te drijven met andere spelers en een eigen winkel te openen.
 
-Meer informatie:
+Meer informatie vind je op de pagina:
 
 [[Economie]]
 
 ----
 
-== Stem dagelijks ==
-
-Door dagelijks te stemmen help je de server groeien.
-
-Als beloning ontvang je verschillende voordelen, zoals:
-
-* Vote Keys
-* ClaimBlocks
-* Andere beloningen
-
-Meer informatie:
-
-[[Stemmen]]
-
-----
-
 == Bezoek andere spelers ==
 
-Met PlayerWarps kun je openbare locaties bezoeken van andere spelers.
+Via PlayerWarps kun je eenvoudig locaties van andere spelers bezoeken.
 
-Denk aan:
+Hier vind je onder andere winkels, XP farms, bouwprojecten en andere interessante plekken binnen de community.
 
-* Winkels
-* XP Farms
-* Bases
-* Bouwprojecten
-
-Meer informatie:
+Meer informatie vind je op de pagina:
 
 [[PlayerWarps]]
 
 ----
 
-== Level omhoog ==
+== Verzamel beloningen ==
 
-Door actief te spelen verdien je ervaring en stijg je in level.
+Tijdens het spelen kun je verschillende beloningen verzamelen, zoals crate keys, tokens en andere waardevolle items.
 
-Hoe hoger je level, hoe meer voortgang je hebt gemaakt op de server.
+Daarnaast kun je dagelijks stemmen op de server om extra beloningen te ontvangen.
+
+Meer informatie vind je op de pagina's:
+
+[[Crates]]
+
+[[Tokens]]
+
+[[Stemmen]]
 
 ----
 
-== Hulp nodig? ==
+== Stijg in level ==
 
-Kom je ergens niet uit?
+Door actief te spelen verdien je ervaring en stijg je in level.
 
-Bekijk de andere pagina's op deze wiki of vraag hulp via onze Discord server.
+Je level laat zien hoeveel tijd en moeite je in de server hebt gestoken en geeft je een mooie plek op de ranglijsten om naartoe te werken.
 
-Veel succes en vooral veel plezier op AdventuresCraft!
+----
+
+== Maak deel uit van de community ==
+
+AdventuresCraft draait niet alleen om bouwen en geld verdienen. De server draait ook om samenwerken, handelen en het ontmoeten van andere spelers.
+
+Sluit je aan bij onze Discord server om op de hoogte te blijven van updates, evenementen en nieuwe functies.
+
+----
